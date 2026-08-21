@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Frequência Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Gestão de Frequência Escolar</h1>
+            <p class="subtitle">Solução para alunos desistentes</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Seção de adicionar aluno -->
+            <section class="section add-student">
+                <h2>Adicionar Aluno</h2>
+                <div class="form-group">
+                    <input type="text" id="studentName" placeholder="Nome do aluno" class="input-field">
+                    <button id="addStudentBtn" class="btn btn-primary">Adicionar</button>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="isDesistent"> Marcar como desistente
+                    </label>
+                </div>
+            </section>
+
+            <!-- Seção de estatísticas -->
+            <section class="section stats">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total de Alunos</h3>
+                        <p id="totalStudents">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Alunos Ativos</h3>
+                        <p id="activeStudents">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Alunos Desistentes</h3>
+                        <p id="desistentStudents">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Frequência da Turma</h3>
+                        <p id="classFrequency">0%</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de chamada -->
+            <section class="section attendance">
+                <h2>Chamada do Dia</h2>
+                <div class="attendance-controls">
+                    <button id="markAllPresent" class="btn btn-success">Marcar Todos Presentes</button>
+                    <button id="markAllAbsent" class="btn btn-danger">Marcar Todos Ausentes</button>
+                    <button id="resetAttendance" class="btn btn-warning">Resetar Chamada</button>
+                </div>
+                <div id="studentList" class="student-list">
+                    <!-- Lista de alunos será gerada aqui -->
+                </div>
+            </section>
+
+            <!-- Seção de histórico -->
+            <section class="section history">
+                <h2>Histórico de Frequência</h2>
+                <div id="historyContainer">
+                    <p class="empty-message">Nenhuma chamada registrada ainda.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
